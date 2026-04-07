@@ -1,0 +1,12 @@
+# Esta aplicación utiliza una API Fake desde el archivo server
+
+// Simulación de API de empleados
+app.get("/api/empleados", (req, res) => {
+    res.json([
+        { id: 1, nombre: "Juan Pérez", cargo: "Backend Developer" },
+        { id: 2, nombre: "Ana Gómez", cargo: "Data Analyst" },
+        { id: 3, nombre: "Carlos Ruiz", cargo: "UX Designer" }
+    ]);
+});
+
+Se ejecuta con nodemon server.js
