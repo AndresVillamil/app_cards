@@ -10,3 +10,9 @@ app.get("/api/empleados", (req, res) => {
 });
 
 Se ejecuta con nodemon server.js
+
+para compartir localhost:
+
+npx tunnelmole "puerto"
+
+![alt text](image.png)
