@@ -13,6 +13,18 @@ Se ejecuta con nodemon server.js
 
 para compartir localhost:
 
-npx tunnelmole "puerto"
+npx tunnelmole "puerto" 
 
 ![alt text](image.png)
+
+o
+
+Instalación global Node.js:
+
+npm install -g tunnelmole
+
+Ejecutar:
+
+![alt text](image-1.png)
+
+
